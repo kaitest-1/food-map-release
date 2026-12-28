@@ -7,7 +7,7 @@
 - [Android 版使用說明](https://github.com/kaitest-1/food-map-release/raw/main/FoodMap-guide.pdf)
 - [iPhone 版使用說明](https://github.com/kaitest-1/food-map-release/raw/main/FoodMap-iPhone-guide.pdf)
 
-下方的檔案是 Android 版。iPhone 版的安裝檔請向提供這個 app 的人索取。
+## Android 版
 
 | 檔案 | 用途 |
 |---|---|
@@ -16,7 +16,16 @@
 | jp.zip、cn.zip、ocr.zip | 精簡版在 app 內下載的資料 |
 | version.json | app 檢查新版用 |
 
-## 在 app 內自動檢查新版
+## iPhone 版
+
+適用 iOS 16.4 以上。要用電腦安裝，免費 Apple 帳號每 7 天要重裝一次，步驟請看上面的 iPhone 版使用說明。
+
+| 檔案 | 用途 |
+|---|---|
+| [FoodMap-lite.ipa](https://github.com/kaitest-1/food-map-release/raw/main/FoodMap-lite.ipa) | 精簡版 1.30，約 21 MB，日本、中國大陸與翻譯資料之後在 app 內下載 |
+| FoodMap.ipa | 完整版，約 269 MB，準備中 |
+
+## 在 app 內自動檢查新版（Android）
 
 更多功能 → 檢查新版。更新網址已預設為 `github.com/kaitest-1/food-map-release`，每天檢查一次。
 
