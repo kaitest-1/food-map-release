@@ -2,7 +2,12 @@
 
 最新版在 [Releases](https://github.com/kaitest-1/food-map-release/releases/latest)。
 
-第一次使用請看[手機版使用說明（PDF）](https://github.com/kaitest-1/food-map-release/raw/main/FoodMap-guide.pdf)。
+第一次使用請看操作說明（PDF）：
+
+- [Android 版使用說明](https://github.com/kaitest-1/food-map-release/raw/main/FoodMap-guide.pdf)
+- [iPhone 版使用說明](https://github.com/kaitest-1/food-map-release/raw/main/FoodMap-iPhone-guide.pdf)
+
+下方的檔案是 Android 版。iPhone 版的安裝檔請向提供這個 app 的人索取。
 
 | 檔案 | 用途 |
 |---|---|
