@@ -23,7 +23,7 @@
 | 檔案 | 用途 |
 |---|---|
 | [FoodMap-lite.ipa](https://github.com/kaitest-1/food-map-release/raw/main/FoodMap-lite.ipa) | 精簡版 1.30，約 21 MB，日本、中國大陸與翻譯資料之後在 app 內下載 |
-| FoodMap.ipa | 完整版，約 269 MB，準備中 |
+| [FoodMap.ipa](https://github.com/kaitest-1/food-map-release/releases/download/v1.30/FoodMap.ipa) | 完整版 1.30，約 269 MB，內含所有地區資料 |
 
 ## 在 app 內自動檢查新版（Android）
 
