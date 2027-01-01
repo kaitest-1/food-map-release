@@ -12,7 +12,7 @@
 | 檔案 | 用途 |
 |---|---|
 | [FoodMap.apk](https://github.com/kaitest-1/food-map-release/releases/latest/download/FoodMap.apk) | 完整版，約 520 MB，內含台灣、日本、韓國、越南、泰國、中國大陸、港澳的資料與翻譯 |
-| [FoodMap-lite.apk](https://github.com/kaitest-1/food-map-release/releases/latest/download/FoodMap-lite.apk) | 精簡版，約 20 MB，內含台灣；其他國家與翻譯資料之後在 app 內下載 |
+| [FoodMap-lite.apk](https://github.com/kaitest-1/food-map-release/releases/latest/download/FoodMap-lite.apk) | 精簡版，約 21 MB，內含台灣；其他國家與翻譯資料之後在 app 內下載 |
 | jp.zip、cn.zip、kr.zip、vn.zip、th.zip、ocr.zip | 精簡版在 app 內下載的資料 |
 | version.json | app 檢查新版用 |
 
